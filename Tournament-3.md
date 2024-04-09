@@ -141,3 +141,25 @@ Supercalifragilistic Pool: Possibilities Report
              entry22   22   50    38    72   0.00      0      0 
              entry39   27   50    37    65   0.00      0      0 
 ```
+
+On an M1 mac, we can get even better:
+
+```
+There are 36 teams and 35 games remaining, 34.36B possible outcomes
+2024 NCAA BB Tourny: Americorp Challenge: Possibilities Report
+                      Min  Max  Curr  Max    Win   Times  Times
+              Name   Rank Rank Score Score Chance   Won    Tied Top Champs   
+                SD     1   13   130   430   25.28 8.688B   274M Duk,Gon,Ala,Ore,Ill
+             Rando     1   13   135   437   21.64 7.437B 240.4M Tex,Ari,WSt,MSU,Yal
+                TS     1   13   110   444   20.08 6.901B   194M Bay,Nwn,LWd,TCU,Duq 
+                CT     1   13   110   444   15.37 5.280B   185M Kan,IoS,MSU,NCS,Wis
+              DAS2     1   13   118   400    8.43 2.896B 137.7M Hou,IoS,Cre,UNC,SDS
+                CC     1   13   116   379    3.55 1.219B 73.00M UCn,Mar,Ill,UNC,NCS
+                SC     1   13   117   350    2.32 797.9M 49.32M Pur,IoS,UNC,Wis,Yal
+             Glory     1   13    98   323    0.66   226M 19.63M UCn,Ten,NCS,A&M,Yal
+             Smirk     1   13    96   292    0.59 201.8M 16.47M Cle,TCU,A&M,Ten,Cdo
+              DAS1     1   13    91   305    0.23 80.27M 8.398M Pur,Ari,Yal,Duq,SDS
+                AM     1   13    93   300    0.07 24.97M 2.180M Hou,Yal,Duq,MSU,Ari
+                SB     1   13    92   298    0.02 6.946M 765.9K UCn,Ill,GCy,Day,Cle
+               Dot     1   13    95   266    0.02 6.764M 958.6K UNC,Yal,Duq,SDS,Ill
+```
